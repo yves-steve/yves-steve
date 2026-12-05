@@ -16,6 +16,12 @@
 ![Azure](https://img.shields.io/badge/-Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -36,6 +42,15 @@ A work-in-progress multi-cloud Infrastructure as Code repository featuring:
 - 📊 Automated security scanning with tfsec
 
 *Teaching computers to follow rules so humans don't have to (and explaining cloud bills to management)*
+
+### [☁️ cloudflare-edge-security-showcase](https://github.com/yves-steve/cloudflare-edge-security-showcase)
+A security-focused static-site portfolio lab comparing two deployment paths:
+- 🌐 Cost-aware hosting with Cloudflare Workers Static Assets
+- 🔒 Cloudflare DNS, TLS, CDN, DDoS protection, and WAF controls
+- 🚇 A private GCP origin reached through an outbound-only Cloudflare Tunnel
+- 🧱 Terraform validation, SHA-pinned GitHub Actions, and secret-safe defaults
+
+*Keeping the website public and the origin decidedly less sociable.*
 
 ### [🐦 birdhouse-vision](https://github.com/yves-steve/birdhouse-vision)
 AI-powered bird monitoring with Raspberry Pi and AWS Rekognition:
