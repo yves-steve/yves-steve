@@ -21,6 +21,7 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 *Also semi-fluent in: Azure Identity, YAML debugging, JSON formatting, and deciphering Azure and AWS pricing 💸*
 
@@ -43,6 +44,14 @@ AI-powered bird monitoring with Raspberry Pi and AWS Rekognition:
 - 💰 €18/year running costs with detailed hardware documentation
 
 *Watching birds watch my birdhouse (with AI doing the actual watching)* 🐦
+
+### [🖼️ pi-photo-frame](https://github.com/yves-steve/pi-photo-frame)
+Lightweight, zero-bloat digital photo frame for Raspberry Pi 4:
+- 🖼️ Direct KMS/DRM slideshow engine with EXIF auto-rotation and smooth blurred backdrops
+- 🔌 Yank-safe read-only hot-plug support for USB drives, USB-SATA SSDs, and SD card readers
+- ☁️ Official Google Photos Picker API integration with a dark-mode Flask mobile remote
+
+*Teaching a Raspberry Pi to shuffle holiday snaps without a 400 MB browser eating all the RAM* 🖼️
 
 ## 💡 Fun Facts
 - My code is like my sense of humour: occasionally works, often needs debugging
