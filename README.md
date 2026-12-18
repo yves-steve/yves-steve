@@ -15,7 +15,7 @@
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | [☁️ **cloudflare-edge-security-showcase**](https://github.com/yves-steve/cloudflare-edge-security-showcase) | Static-site security lab comparing Cloudflare Workers vs. a private GCP origin behind an outbound-only Cloudflare Tunnel — *keeping the site public and the origin antisocial.* | Cloudflare · GCP · Terraform · GitHub Actions |
-| [🐙 **fictional-octo-system**](https://github.com/KuduWorks/fictional-octo-system) | Multi-cloud IaC lab with compliance policies, FinOps, GitHub OIDC CI/CD, and `tfsec` scanning — *teaching computers rules and explaining cloud bills to management.* | Terraform · Azure · AWS · GCP |
+| [🐙 **fictional-octo-system**](https://github.com/KuduWorks/fictional-octo-system/blob/main/terraform/README.md) | Multi-cloud IaC lab with compliance policies, FinOps, GitHub OIDC CI/CD, and `tfsec` scanning — *teaching computers rules and explaining cloud bills to management.* | Terraform · Azure · AWS · GCP |
 | [🖼️ **pi-photo-frame**](https://github.com/yves-steve/pi-photo-frame) | Zero-bloat Raspberry Pi 4 photo frame using direct KMS/DRM, yank-safe read-only USB hot-plug, and the Google Photos Picker API — *no 400 MB browser required.* | Python · SDL2/KMS · Flask · Raspberry Pi |
 | [🐦 **birdhouse-vision**](https://github.com/yves-steve/birdhouse-vision) | Weatherproof solar + WiFi dual-Pi bird camera with local NAS storage and optional AWS Rekognition species ID (~€10–20/yr) — *watching birds watch my birdhouse.* | Raspberry Pi · AWS Rekognition · Python |
 
